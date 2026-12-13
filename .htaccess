@@ -1,0 +1,19 @@
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct access to PHP partial/include files and router script
+    RewriteRule ^includes/ - [F,L]
+    RewriteRule ^router\.php$ - [F,L]
+
+    # Map legacy .html routes internally to .php equivalents
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^([a-zA-Z0-9_-]+)\.html$ $1.php [L,QSA]
+
+    # Support extensionless routes matching .php files
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.php -f
+    RewriteRule ^([a-zA-Z0-9_-]+)/?$ $1.php [L,QSA]
+</IfModule>

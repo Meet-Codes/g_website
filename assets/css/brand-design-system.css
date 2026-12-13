@@ -1,0 +1,414 @@
+/* ==========================================================================
+   SHREE GURUKRUPA METAL CAST
+   Metallic Industrial Luxury Website Design System V2.0
+   ========================================================================== */
+
+:root {
+  /* Primary brand colours */
+  --brand-graphite: #202326;
+  --brand-brass: #D6AD58;
+  --brand-copper: #9B4B21;
+  --brand-steel: #596168;
+
+  /* Secondary colours */
+  --carbon-black: #121416;
+  --gunmetal: #31363B;
+  --brushed-silver: #B9BEC2;
+  --silver-mist: #E2E4E6;
+  --antique-brass: #86601F;
+  --polished-gold: #E5BB68;
+  --polished-copper: #CE7948;
+  --molten-orange: #F28C28;
+  --champagne: #F8E4AD;
+
+  /* Neutral colours */
+  --white: #FFFFFF;
+  --platinum: #F5F4F1;
+
+  /* Background colours */
+  --background-main: var(--platinum);
+  --background-white: var(--white);
+  --background-dark: var(--brand-graphite);
+  --background-darker: var(--carbon-black);
+  --background-dark-card: var(--gunmetal);
+
+  /* Typography colours */
+  --text-primary: var(--brand-graphite);
+  --text-secondary: var(--brand-steel);
+  --text-muted: #697178;
+  --text-inverse: var(--white);
+  --text-inverse-muted: var(--brushed-silver);
+  --text-accent-light: var(--antique-brass);
+  --text-accent-dark: var(--brand-brass);
+  --text-link: var(--brand-copper);
+
+  /* Primary CTA */
+  --button-primary-bg: var(--brand-brass);
+  --button-primary-text: var(--brand-graphite);
+  --button-primary-hover: var(--polished-gold);
+
+  /* Secondary CTA */
+  --button-secondary-bg: var(--brand-graphite);
+  --button-secondary-text: var(--white);
+  --button-secondary-hover: var(--gunmetal);
+
+  /* Enquiry CTA */
+  --button-enquiry-bg: var(--brand-copper);
+  --button-enquiry-text: var(--white);
+  --button-enquiry-hover: #783818;
+
+  /* Borders */
+  --border-default: var(--silver-mist);
+  --border-input: #858C92;
+  --border-accent: var(--brand-brass);
+  --border-focus: var(--antique-brass);
+
+  /* Header and navigation */
+  --topbar-bg: var(--carbon-black);
+  --navbar-bg: var(--white);
+  --navbar-text: var(--brand-graphite);
+  --navbar-active: var(--antique-brass);
+
+  /* Footer */
+  --footer-bg: var(--carbon-black);
+  --footer-text: var(--brushed-silver);
+  --footer-heading: var(--brand-brass);
+
+  /* Product cards */
+  --product-card-bg: var(--white);
+  --product-image-bg: var(--white);
+  --product-card-border: var(--silver-mist);
+  --product-card-hover: var(--brand-brass);
+  --product-title: var(--brand-graphite);
+  --product-category: var(--antique-brass);
+
+  /* Functional colours */
+  --success: #217A49;
+  --success-bg: #E8F5ED;
+  --error: #B42318;
+  --error-bg: #FDECEC;
+  --warning: #946200;
+  --warning-bg: #FFF4D6;
+  --info: #245E96;
+  --info-bg: #EAF2FA;
+
+  /* Disabled state */
+  --disabled-bg: #E2E4E6;
+  --disabled-text: #697178;
+
+  /* Typography */
+  --font-heading: 'Sora', sans-serif;
+  --font-body: 'Manrope', sans-serif;
+  --font-technical: 'IBM Plex Mono', monospace;
+
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --sg-radius-sm: 6px;
+  --sg-radius-md: 8px;
+  --sg-radius-lg: 12px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(18, 20, 22, 0.06);
+  --shadow-md: 0 6px 20px rgba(18, 20, 22, 0.10);
+  --shadow-lg: 0 12px 32px rgba(18, 20, 22, 0.15);
+
+  /* Realistic Metallic Finishes (M01 - M06) */
+  --metal-brass: linear-gradient(
+    135deg,
+    #684617 0%,
+    #9F722A 16%,
+    #D6AD58 32%,
+    #F8E4AD 48%,
+    #B68A3C 64%,
+    #E5BB68 82%,
+    #79531C 100%
+  );
+
+  --metal-steel: linear-gradient(
+    135deg,
+    #42494F 0%,
+    #8C949B 16%,
+    #D5D8DC 32%,
+    #F6F7F8 48%,
+    #A2A9AF 64%,
+    #D5D8DC 82%,
+    #596168 100%
+  );
+
+  --metal-gunmetal: linear-gradient(
+    135deg,
+    #101214 0%,
+    #25282B 20%,
+    #454B51 40%,
+    #697178 50%,
+    #31363B 70%,
+    #202326 85%,
+    #101214 100%
+  );
+
+  --metal-copper: linear-gradient(
+    135deg,
+    #54230E 0%,
+    #9B4B21 16%,
+    #CE7948 32%,
+    #F3C09A 48%,
+    #B76334 64%,
+    #DB986D 82%,
+    #753717 100%
+  );
+
+  --metal-molten: linear-gradient(
+    135deg,
+    #6B210A 0%,
+    #B83C0B 16%,
+    #F28C28 32%,
+    #FFDB59 48%,
+    #FFF3B0 58%,
+    #FFAA24 80%,
+    #C54A0B 100%
+  );
+
+  --metal-platinum: linear-gradient(
+    135deg,
+    #B9BEC2 0%,
+    #E2E4E6 16%,
+    #FFFFFF 32%,
+    #F5F4F1 48%,
+    #D0D4D7 64%,
+    #F9FAFB 82%,
+    #BEC3C7 100%
+  );
+
+  /* Subtle metallic surface grain */
+  --metal-grain: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.04) 0px,
+    rgba(255, 255, 255, 0.04) 1px,
+    rgba(0, 0, 0, 0.035) 1px,
+    transparent 3px
+  );
+}
+
+/* ==========================================================================
+   Reusable Metallic Utility Classes
+   ========================================================================== */
+.brushed-brass {
+  background-color: var(--brand-brass);
+  background-image: var(--metal-grain), var(--metal-brass);
+  color: var(--brand-graphite);
+}
+
+.brushed-steel {
+  background-color: var(--brushed-silver);
+  background-image: var(--metal-grain), var(--metal-steel);
+  color: var(--brand-graphite);
+}
+
+.brushed-gunmetal {
+  background-color: var(--gunmetal);
+  background-image: var(--metal-grain), var(--metal-gunmetal);
+  color: var(--white);
+}
+
+.polished-copper {
+  background-color: var(--brand-copper);
+  background-image: var(--metal-grain), var(--metal-copper);
+  color: var(--white);
+}
+
+.molten-metal {
+  background-color: var(--molten-orange);
+  background-image: var(--metal-molten);
+  color: var(--brand-graphite);
+}
+
+.satin-platinum {
+  background-color: var(--platinum);
+  background-image: var(--metal-platinum);
+  color: var(--brand-graphite);
+}
+
+.metal-divider {
+  width: 72px;
+  height: 3px;
+  border: 0;
+  margin: 14px 0 18px;
+  background: var(--metal-brass);
+  border-radius: 2px;
+}
+
+.metal-divider-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.metallic-dark-section {
+  color: var(--text-inverse);
+  background-color: var(--brand-graphite);
+  background-image:
+    linear-gradient(rgba(18, 20, 22, 0.72), rgba(18, 20, 22, 0.84)),
+    var(--metal-grain),
+    var(--metal-gunmetal);
+}
+
+/* ==========================================================================
+   Metallic Button Hierarchy
+   ========================================================================== */
+.btn-brand-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 24px;
+  background: var(--button-primary-bg);
+  color: var(--button-primary-text);
+  border: 1px solid var(--antique-brass);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.btn-brand-primary:hover,
+.btn-brand-primary:focus {
+  background: var(--button-primary-hover);
+  color: var(--button-primary-text);
+  box-shadow: var(--shadow-md);
+  text-decoration: none;
+}
+
+.btn-brand-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 24px;
+  background: var(--button-secondary-bg);
+  color: var(--button-secondary-text);
+  border: 1px solid var(--gunmetal);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color var(--transition-normal);
+}
+
+.btn-brand-secondary:hover,
+.btn-brand-secondary:focus {
+  background: var(--button-secondary-hover);
+  color: var(--button-secondary-text);
+  text-decoration: none;
+}
+
+.btn-brand-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 24px;
+  background: transparent;
+  color: var(--antique-brass);
+  border: 1.5px solid var(--antique-brass);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color var(--transition-normal);
+}
+
+.btn-brand-outline:hover,
+.btn-brand-outline:focus {
+  background: var(--platinum);
+  color: var(--antique-brass);
+  text-decoration: none;
+}
+
+.btn-brand-enquiry {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 24px;
+  background: var(--button-enquiry-bg);
+  color: var(--button-enquiry-text);
+  border: 1px solid var(--button-enquiry-bg);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color var(--transition-normal);
+}
+
+.btn-brand-enquiry:hover,
+.btn-brand-enquiry:focus {
+  background: var(--button-enquiry-hover);
+  color: var(--button-enquiry-text);
+  text-decoration: none;
+}
+
+.btn-brand-metallic {
+  display: inline-flex;
+  padding: 2px;
+  background: var(--metal-brass);
+  border: 1px solid #B68A3C;
+  border-radius: 6px;
+  color: var(--brand-graphite);
+  text-decoration: none;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.35), 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.btn-brand-metallic .button-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 10px 24px;
+  background: var(--brand-brass);
+  color: var(--brand-graphite);
+  border-radius: 3px;
+  font-family: var(--font-body);
+  font-weight: 700;
+  transition: background-color var(--transition-normal);
+}
+
+.btn-brand-metallic:hover .button-label {
+  background: var(--polished-gold);
+}
+
+.btn-brand-disabled,
+button:disabled {
+  background: var(--disabled-bg) !important;
+  color: var(--disabled-text) !important;
+  border-color: var(--silver-mist) !important;
+  cursor: not-allowed;
+  box-shadow: none !important;
+}
+
+.btn-brand-primary:focus-visible,
+.btn-brand-secondary:focus-visible,
+.btn-brand-outline:focus-visible,
+.btn-brand-enquiry:focus-visible,
+.btn-brand-metallic:focus-visible {
+  outline: 3px solid var(--border-focus);
+  outline-offset: 4px;
+}
+
+/* Accessibility: Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
